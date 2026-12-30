@@ -1,0 +1,74 @@
+:root{--canvas:#0A0A0C;--surface:#121316;--elevated:#1A1C21;--border:#262930;--border2:#3A3F4B;--apex:#E10600;--purple:#A855F7;--green:#00D26A;--amber:#F5A623;--cyan:#06B6D4;--text:#F4F5F7;--sec:#9BA1AC;--muted:#5F6672}
+*{box-sizing:border-box}html,body{margin:0;background:var(--canvas);color:var(--text);font-family:Inter,system-ui,sans-serif}
+body{display:flex;min-height:100dvh}a{color:inherit;text-decoration:none}
+#sidebar{width:232px;flex:0 0 232px;background:var(--surface);border-right:1px solid var(--border);padding:18px 12px;position:sticky;top:0;height:100dvh;overflow:auto}
+.logo{font-family:"Chakra Petch";font-weight:700;letter-spacing:.12em;font-size:20px}.logo b{color:var(--apex)}
+.tag{font-family:"JetBrains Mono";font-size:8px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin:4px 0 18px}
+.nav a{display:block;padding:9px 10px;border-left:3px solid transparent;color:var(--sec);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.nav a:hover,.nav a.on{color:var(--text);background:var(--elevated);border-left-color:var(--apex)}
+main{flex:1;min-width:0;padding:20px 24px 90px}
+#topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+h1{font-family:"Chakra Petch";letter-spacing:.06em;margin:0;font-size:28px;text-transform:uppercase}h2{font-family:"Chakra Petch";letter-spacing:.05em;text-transform:uppercase;font-size:17px;margin:0 0 12px}
+.sub{color:var(--sec);font-size:13px;margin-top:4px}
+.btn{background:var(--apex);color:#fff;border:0;padding:9px 14px;font-weight:700;cursor:pointer;border-radius:3px;font-size:13px}
+.btn.ghost{background:var(--elevated);border:1px solid var(--border2);color:var(--text)}.btn.sm{padding:5px 9px;font-size:12px}.btn.danger{background:transparent;border:1px solid var(--apex);color:#ff6b66}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:16px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stat{border-top:3px solid var(--apex)}.stat .v{font-family:"Chakra Petch";font-size:30px;font-weight:700;font-variant-numeric:tabular-nums}.stat .l{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.hero{position:relative;border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-bottom:14px;min-height:190px;background:#000}
+.hero img{width:100%;height:220px;object-fit:cover;opacity:.65;display:block}.hero .in{position:absolute;left:20px;bottom:16px}.hero h2{font-size:34px;margin:0}
+.empty{text-align:center;padding:34px 16px;color:var(--sec)}.empty h3{color:var(--text);font-family:"Chakra Petch";text-transform:uppercase}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}th{color:var(--muted);text-transform:uppercase;font-size:11px;letter-spacing:.06em}
+.tblwrap{overflow-x:auto}tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+input,select,textarea{width:100%;background:var(--elevated);border:1px solid var(--border2);color:var(--text);padding:9px;border-radius:3px;font:inherit;font-size:13px}
+label{font-size:11px;color:var(--sec);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.field{margin-bottom:12px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.toolbar input,.toolbar select{width:auto;flex:1;min-width:150px}
+.badge{font-family:"JetBrains Mono";font-size:9px;padding:2px 5px;border:1px solid var(--border2);border-radius:2px;text-transform:uppercase;font-weight:600}
+.badge.red{background:rgba(225,6,0,.15);color:#ff7a73;border-color:rgba(225,6,0,.5)}.badge.green{color:var(--green);border-color:rgba(0,210,106,.4)}.badge.amber{color:var(--amber);border-color:rgba(245,166,35,.4)}.badge.cyan{color:var(--cyan)}
+.bar{height:8px;background:var(--elevated);margin:6px 0}.bar i{display:block;height:100%;background:var(--apex)}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:50;overflow:auto;padding:20px}
+.modalbox{max-width:760px;margin:20px auto;background:var(--surface);border:1px solid var(--border2);padding:20px;border-radius:4px}
+#toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:var(--elevated);border:1px solid var(--border2);padding:10px 16px;z-index:60;border-radius:3px;font-size:13px}
+#bottomnav{display:none}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.cal .d{min-height:86px;background:var(--surface);border:1px solid var(--border);padding:6px;font-size:11px}.cal .today{border-color:var(--apex)}.cal .ev{background:rgba(225,6,0,.18);padding:2px 4px;margin-top:4px;border-radius:2px;cursor:pointer}
+.mono{font-family:"JetBrains Mono";font-variant-numeric:tabular-nums}.muted{color:var(--muted)}.sec{color:var(--sec)}
+.sync{font-family:"JetBrains Mono";font-size:11px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){#sidebar{display:none}main{padding:14px 14px 92px}.grid2,.grid3,.formgrid{grid-template-columns:1fr}
+#bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--surface);border-top:1px solid var(--border);z-index:40;overflow-x:auto}
+#bottomnav a{flex:1;text-align:center;padding:10px 6px;font-size:10px;text-transform:uppercase;color:var(--sec);white-space:nowrap}#bottomnav a.on{color:#fff;border-top:2px solid var(--apex)}
+.cal .d{min-height:58px}.hero h2{font-size:24px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr}h1{font-size:22px}}
+/* --- Prototype fidelity pass (apexium_motorsports_interactive_mobile_prototype) --- */
+*{-webkit-tap-highlight-color:transparent}
+::-webkit-scrollbar{width:4px;height:4px}::-webkit-scrollbar-track{background:#0A0A0C}::-webkit-scrollbar-thumb{background:#262930}
+.tnum,.stat .v,td.mono{font-variant-numeric:tabular-nums lining-nums}
+@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes pulseSync{0%,100%{opacity:1}50%{opacity:.35}}
+#view{animation:fadeIn .18s ease-out}
+.card{border-radius:2px;padding:12px}
+.card h2{font-size:12px;letter-spacing:.1em;color:var(--sec)}
+.stat{border-top:1px solid var(--border);border-left:3px solid var(--apex)}
+.stat .v{font-size:24px}
+table{font-size:12px}th{background:var(--elevated);color:var(--muted);font-size:10px}
+.btn{border-radius:2px}
+.prov-badge{font-family:"JetBrains Mono";font-size:9px;letter-spacing:.04em;padding:2px 4px;border-radius:2px;display:inline-flex;gap:3px;text-transform:uppercase;font-weight:600}
+.badge.green{background:rgba(0,210,106,.12)} .badge.amber{background:rgba(245,166,35,.10)} .badge.cyan{background:rgba(6,182,212,.12)}
+.brand{display:flex;align-items:center;gap:8px}
+.syncdot{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block}
+.syncdot.local{background:var(--muted)} .syncdot.syncing{background:var(--text);animation:pulseSync 1.1s infinite}
+.quickgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:14px}
+.quickgrid a{background:var(--surface);border:1px solid var(--border);border-radius:2px;padding:10px 6px;text-align:center;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--sec);font-weight:600}
+.quickgrid a:hover{border-color:var(--border2);color:var(--text)}
+@media(max-width:860px){
+ #topbar{background:var(--surface);border-bottom:1px solid var(--border);margin:-14px -14px 14px;padding:10px 16px;position:sticky;top:0;z-index:20}
+ h1{font-size:15px;letter-spacing:.12em}
+ #bottomnav{display:grid;grid-template-columns:repeat(5,1fr);height:64px;overflow:visible}
+ #bottomnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0;font-size:10px;text-transform:none;letter-spacing:.02em;color:var(--muted);border-top:2px solid transparent}
+ #bottomnav a.on{color:var(--apex);border-top-color:var(--apex)}
+ .quickgrid{grid-template-columns:repeat(3,1fr)}
+ #modal{padding:0;display:flex;align-items:flex-end;justify-content:center}
+ .modalbox{width:100%;max-width:412px;margin:0;background:var(--elevated);border-top:1px solid var(--border2);border-radius:12px 12px 0 0;padding:16px;max-height:82dvh;overflow:auto}
+ .hero{min-height:150px}.hero img{height:170px}.hero h2{font-size:20px}
+}
